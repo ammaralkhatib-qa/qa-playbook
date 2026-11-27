@@ -1,8 +1,8 @@
 # QA Playbook
 
-[![docs](https://github.com/3mmario/qa-playbook/actions/workflows/docs.yml/badge.svg)](https://github.com/3mmario/qa-playbook/actions/workflows/docs.yml)
+[![docs](https://github.com/ammaralkhatib-qa/qa-playbook/actions/workflows/docs.yml/badge.svg)](https://github.com/ammaralkhatib-qa/qa-playbook/actions/workflows/docs.yml)
 
-A practical QA handbook published as a documentation site (MkDocs Material). Live site: <https://3mmario.github.io/qa-playbook/>
+A practical QA handbook published as a documentation site (MkDocs Material). Live site: <https://ammaralkhatib-qa.github.io/qa-playbook/>
 
 ![Home page](docs/assets/home.png)
 

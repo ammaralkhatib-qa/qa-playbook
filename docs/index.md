@@ -35,4 +35,4 @@ Examples use public practice sites built for testing: [saucedemo.com](https://ww
 
 ## About
 
-Maintained by **Ammar Alkhatib**, QA Engineer, ISTQB CTFL 4.0.1. [GitHub](https://github.com/3mmario) - [LinkedIn](https://www.linkedin.com/in/ammaral).
+Maintained by **Ammar Alkhatib**, QA Engineer, ISTQB CTFL 4.0.1. [GitHub](https://github.com/ammaralkhatib-qa) - [LinkedIn](https://www.linkedin.com/in/ammaral).

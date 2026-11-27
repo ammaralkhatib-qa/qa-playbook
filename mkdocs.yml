@@ -1,9 +1,9 @@
-﻿site_name: QA Playbook
+site_name: QA Playbook
 site_description: A practical QA handbook - strategy, SIT, test design, defects, automation, metrics and responsible AI use.
 site_author: Ammar Alkhatib
-site_url: https://3mmario.github.io/qa-playbook/
-repo_url: https://github.com/3mmario/qa-playbook
-repo_name: 3mmario/qa-playbook
+site_url: https://ammaralkhatib-qa.github.io/qa-playbook/
+repo_url: https://github.com/ammaralkhatib-qa/qa-playbook
+repo_name: ammaralkhatib-qa/qa-playbook
 edit_uri: edit/main/docs/
 copyright: Copyright &copy; 2026 Ammar Alkhatib - MIT License
 
@@ -62,7 +62,7 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/3mmario
+      link: https://github.com/ammaralkhatib-qa
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/ammaral
 
