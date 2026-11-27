@@ -1,0 +1,85 @@
+﻿site_name: QA Playbook
+site_description: A practical QA handbook - strategy, SIT, test design, defects, automation, metrics and responsible AI use.
+site_author: Ammar Alkhatib
+site_url: https://3mmario.github.io/qa-playbook/
+repo_url: https://github.com/3mmario/qa-playbook
+repo_name: 3mmario/qa-playbook
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 Ammar Alkhatib - MIT License
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/3mmario
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/ammaral
+
+nav:
+  - Home: index.md
+  - Strategy:
+      - Test strategy: strategy.md
+      - Metrics that matter: metrics.md
+  - Integration & design:
+      - SIT playbook: sit-playbook.md
+      - Writing test cases: test-cases.md
+      - Exploratory testing: exploratory.md
+  - Defects & release:
+      - Defect management: defects.md
+      - Regression & release checklist: release.md
+  - Technical:
+      - API & database testing: api-db.md
+      - Automation strategy: automation.md
+      - AI in QA: ai-in-qa.md
+  - Templates: templates.md
